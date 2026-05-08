@@ -1,4 +1,4 @@
-# StoreRate - FullStack Intern Coding Challenge
+# StoreRate - FullStack App
 
 A full-stack web application for store ratings with role-based access control.
 
